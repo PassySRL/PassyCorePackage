@@ -23,12 +23,12 @@ let package = Package(
                                         package: "signalr-client-swift",
                                         condition: .when(platforms: [.iOS, .macCatalyst, .macOS]))]),
         .binaryTarget(name: "PassyAbstractions",
-                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.38/PassyAbstractions-1.0.38.xcframework.zip", checksum: "b716157b189752d8161e50951cd153f5756691d38f1d266f82d1ca29d09da294"),
+                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.56/PassyAbstractions-1.0.56.xcframework.zip", checksum: "68d2618ba6a4d28c9cb54d4582317f159fb6375da376b3696c7fe8b0d3144bdd"),
         .binaryTarget(name: "PassyDiagnostics",
-                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.38/PassyDiagnostics-1.0.38.xcframework.zip", checksum: "65b796d111c35cdaa196ae6e9aaa5b690e2f18243f9e99863e4140bead3cd065"),
+                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.56/PassyDiagnostics-1.0.56.xcframework.zip", checksum: "d2eaa09f450847a223a69dbf6326a3ddee56377f1609aa9db6bd01669a84a53d"),
         .binaryTarget(name: "PassyCore",
-                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.38/PassyCore-1.0.38.xcframework.zip", checksum: "fb986f6b71cda972c289617f784b7825870aafb7c450e0021dfaa71c237cf4a2"),
+                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.56/PassyCore-1.0.56.xcframework.zip", checksum: "d2da65b10d91f0b00466bccc95531b36f861bc3e9acf17530deafd65c455ac67"),
         .binaryTarget(name: "PassySecurity",
-                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.38/PassySecurity-1.0.38.xcframework.zip", checksum: "f2e357f30ddaf78d6f77faf6758b48ae2557f6b38a5eb2e3d3814ed1a3ade594")
+                      url: "https://github.com/PassySRL/PassyCorePackage/releases/download/1.0.56/PassySecurity-1.0.56.xcframework.zip", checksum: "7269f6137feebdea5ec72713746e79269a987ffcdf7293b2cb341eb75cd5c3d8")
     ]
 )
